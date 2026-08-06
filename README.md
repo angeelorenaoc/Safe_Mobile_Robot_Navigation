@@ -8,14 +8,8 @@
 - [Motivation](#motivation)
 - [Objectives](#objectives)
 - [System Architecture](#system-architecture)
-  - [Hardware Architecture](#hardware-architecture)
-  - [Control Architecture](#control-architecture)
-- [Project Organization](#project-organization)
-- [Software Stack](#software-stack)
-- [Execution Pipeline](#execution-pipeline)
-- [Repository Structure](#repository-structure)
+  - [Hardware Architecture and communication Interface](#hardware-architecture)
 - [Future Work](#future-work)
-- [Citation](#citation)
 - [License](#license)
 
 ---
@@ -62,12 +56,9 @@ The main objectives of this project are:
 
 # System Architecture
 
-The proposed robotic platform is divided into two computational levels:
-
-- **High-level computing**, executed on the Jetson Orin AGX.
-- **Low-level embedded control**, executed on the STM32 microcontroller.
-
-These levels communicate using **ROS 2** and **micro-ROS**, enabling real-time exchange of sensor measurements and control commands.
+<p align="center">
+    <img src="Architectura_completa.png" width="950">
+</p>
 
 ---
 
@@ -76,6 +67,13 @@ These levels communicate using **ROS 2** and **micro-ROS**, enabling real-time e
 <p align="center">
     <img src="Hardware.png" width="950">
 </p>
+
+The proposed robotic platform is divided into two computational levels:
+
+- **High-level computing**, executed on the Jetson Orin AGX.
+- **Low-level embedded control**, executed on the STM32 microcontroller.
+
+These levels communicate using **ROS 2** and **micro-ROS**, enabling real-time exchange of sensor measurements and control commands.
 
 The hardware platform consists of:
 
@@ -87,31 +85,6 @@ The hardware platform consists of:
 - Motor driver (IHM04A1)
 
 The Jetson executes the perception and navigation algorithms, while the STM32 performs the embedded motor control.
-
----
-
-## Control Architecture
-
-<p align="center">
-    <img src="Architectura_completa.png" width="950">
-</p>
-
-
----
-
-# Software Stack
-
-| Component | Description |
-|------------|-------------|
-| ROS 2 Jazzy | Middleware |
-| micro-ROS | Embedded communication |
-| C++ | Control algorithms |
-| Python | Data processing |
-| MATLAB | Experimental analysis |
-| Eigen | Matrix computations |
-| OSQP | Quadratic Programming solver |
-| STM32CubeIDE | Embedded development |
-| Intel RealSense SDK | Depth camera interface |
 
 
 # Future Work
