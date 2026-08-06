@@ -27,15 +27,3 @@ Modelo cinemático.
 
 
 ## ROS2 Node
-
-Topics
-
-Messages
-
-## Results
-
-Trayectorias
-
-Errores
-
-Comparaciones
