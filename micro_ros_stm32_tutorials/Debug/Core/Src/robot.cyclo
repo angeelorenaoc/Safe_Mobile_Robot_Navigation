@@ -1,0 +1,6 @@
+../Core/Src/robot.c:10:6:RobotKinematics_Init	1
+../Core/Src/robot.c:59:6:RobotKinematics_Update	1
+../Core/Src/robot.c:105:7:W_Control_Law	3
+../Core/Src/robot.c:135:6:VL_Control_Law	2
+../Core/Src/robot.c:163:6:Angular_Vel	1
+../Core/Src/robot.c:170:6:Modelo	1

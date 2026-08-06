@@ -1,0 +1,11 @@
+../Drivers/CMSIS/Include/core_cm4.h:1938:34:__NVIC_SystemReset	1
+../Core/Src/freertos.c:75:6:error_loop	1
+../Core/Src/freertos.c:136:6:subscription_callback	3
+../Core/Src/freertos.c:155:6:reset_callback	1
+../Core/Src/freertos.c:165:13:control	15
+../Core/Src/freertos.c:207:13:Forward	3
+../Core/Src/freertos.c:221:13:Backward	3
+../Core/Src/freertos.c:260:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:302:6:StartDefaultTask	31
+../Core/Src/freertos.c:521:6:HAL_TIM_IC_CaptureCallback	3
+../Core/Src/freertos.c:546:6:HAL_TIM_PeriodElapsedCallback	4

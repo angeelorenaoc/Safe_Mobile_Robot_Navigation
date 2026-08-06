@@ -1,0 +1,2 @@
+../Core/Src/kalman_filter.c:12:6:KalmanFilter_Init	24	static
+../Core/Src/kalman_filter.c:58:7:KalmanFilter_Update	80	static
